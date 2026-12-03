@@ -1,9 +1,18 @@
 {
-  "generatedAt": 1796252182225,
-  "generatedAtISO": "2026-12-02T22:56:22.225Z",
+  "generatedAt": 1796289545934,
+  "generatedAtISO": "2026-12-03T09:19:05.934Z",
   "source": "https://cs.sjtu.edu.cn/xshd.html",
   "count": 18,
   "seminars": [
+    {
+      "title": "全球午餐会｜2026秋第10期:面向长程软件开发任务的智能体强化学习方法",
+      "date": "2026-12-04",
+      "time": "2026.12.04 12:00",
+      "location": "SEIEE 3-414",
+      "speaker": "董益宏",
+      "poster": "https://cs.sjtu.edu.cn/upload/image/20261203/20261203140543.png",
+      "link": "https://cs.sjtu.edu.cn/xshd/2107.html"
+    },
     {
       "title": "全球午餐会｜2026秋第9期:从模型到行动：具身智能推理系统的设计与优化",
       "date": "2026-11-27",
@@ -156,15 +165,6 @@
       "speaker": "刘锦阳",
       "poster": "https://cs.sjtu.edu.cn/upload/image/20260604/20260604104322.png",
       "link": "https://cs.sjtu.edu.cn/xshd/1726.html"
-    },
-    {
-      "title": "全球午餐会｜2026春第12期:基于OpenClaw的下一代AIOS手机新范式",
-      "date": "2026-05-29",
-      "time": "2026.05.29 12:00",
-      "location": "SEIEE 3-414",
-      "speaker": "徐俊波",
-      "poster": "https://cs.sjtu.edu.cn/upload/image/20260526/20260526102237.jpg",
-      "link": "https://cs.sjtu.edu.cn/xshd/1721.html"
     }
   ]
 }
