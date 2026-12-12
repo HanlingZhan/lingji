@@ -1,9 +1,45 @@
 {
-  "generatedAt": 1796856082432,
-  "generatedAtISO": "2026-12-09T22:41:22.432Z",
+  "generatedAt": 1797036240959,
+  "generatedAtISO": "2026-12-12T00:44:00.959Z",
   "source": "https://cs.sjtu.edu.cn/xshd.html",
   "count": 18,
   "seminars": [
+    {
+      "title": "Al Agents as SocialActors",
+      "date": "2026-12-18",
+      "time": "2026.12.18 13:30",
+      "location": "SEIEE 3-414",
+      "speaker": "Jen-tse Huang",
+      "poster": "https://cs.sjtu.edu.cn/upload/image/20261211/20261211095836.png",
+      "link": "https://cs.sjtu.edu.cn/xshd/2125.html"
+    },
+    {
+      "title": "Combinatoriallimitations oflist-decoding Reed-Solomon codes",
+      "date": "2026-12-17",
+      "time": "2026.12.17 13:00",
+      "location": "SEIEE 4-E Valley",
+      "speaker": "Venkatesan Guruswami",
+      "poster": "https://cs.sjtu.edu.cn/upload/image/20261211/20261211100156.png",
+      "link": "https://cs.sjtu.edu.cn/xshd/2126.html"
+    },
+    {
+      "title": "Essentially All Models are Wrong, but Some are Useful",
+      "date": "2026-12-16",
+      "time": "2026.12.16 10:00",
+      "location": "SEIEE 3-412",
+      "speaker": "Lieven Eeckhout",
+      "poster": "https://cs.sjtu.edu.cn/upload/image/20261211/20261211100342.png",
+      "link": "https://cs.sjtu.edu.cn/xshd/2127.html"
+    },
+    {
+      "title": "全球午餐会｜2026秋第11期:语音编辑前沿探索：让模型随意“捏”声音",
+      "date": "2026-12-11",
+      "time": "2026.12.11 12:00",
+      "location": "SEIEE 3-414",
+      "speaker": "马子阳",
+      "poster": "https://cs.sjtu.edu.cn/upload/image/20261211/20261211095648.png",
+      "link": "https://cs.sjtu.edu.cn/xshd/2123.html"
+    },
     {
       "title": "全球午餐会｜2026秋第10期:面向长程软件开发任务的智能体强化学习方法",
       "date": "2026-12-04",
@@ -122,15 +158,6 @@
       "link": "https://cs.sjtu.edu.cn/xshd/1896.html"
     },
     {
-      "title": "Parallel Blockchains and Applications",
-      "date": "2026-09-15",
-      "time": "2026.09.15 13:30",
-      "location": "SEIEE 4-E Valley",
-      "speaker": "沈俞",
-      "poster": "https://cs.sjtu.edu.cn/upload/image/20260910/20260910083610.png",
-      "link": "https://cs.sjtu.edu.cn/xshd/1877.html"
-    },
-    {
       "title": "启智育才，计往开来 | 第29届全国高校计算机系主任/院长论坛",
       "date": "2026-08-14",
       "time": "2026.08.14-16",
@@ -138,33 +165,6 @@
       "speaker": "",
       "poster": "https://cs.sjtu.edu.cn/upload/image/20260520/20260520085041.png",
       "link": "https://cs.sjtu.edu.cn/xshd/1706.html"
-    },
-    {
-      "title": "全球午餐会｜2026春第15期:AI 在游戏行业的深度应用",
-      "date": "2026-06-26",
-      "time": "2026.06.26 12:00",
-      "location": "SEIEE 3-414",
-      "speaker": "冷子昂",
-      "poster": "https://cs.sjtu.edu.cn/upload/image/20260707/20260707135927.png",
-      "link": "https://cs.sjtu.edu.cn/xshd/1766.html"
-    },
-    {
-      "title": "全球午餐会｜2026春第14期:From Algorithms & RL to LLM-based Agents",
-      "date": "2026-06-12",
-      "time": "2026.06.12 12:00",
-      "location": "SEIEE 3-414",
-      "speaker": "熊国钧",
-      "poster": "https://cs.sjtu.edu.cn/upload/image/20260610/20260610164638.jpg",
-      "link": "https://cs.sjtu.edu.cn/xshd/1731.html"
-    },
-    {
-      "title": "全球午餐会｜2026春第13期:面向未来科学计算的高性能数据压缩",
-      "date": "2026-06-05",
-      "time": "2026.06.05 12:00",
-      "location": "SEIEE 3-414",
-      "speaker": "刘锦阳",
-      "poster": "https://cs.sjtu.edu.cn/upload/image/20260604/20260604104322.png",
-      "link": "https://cs.sjtu.edu.cn/xshd/1726.html"
     }
   ]
 }
