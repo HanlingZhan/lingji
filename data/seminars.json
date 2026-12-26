@@ -1,9 +1,27 @@
 {
-  "generatedAt": 1797036240959,
-  "generatedAtISO": "2026-12-12T00:44:00.959Z",
+  "generatedAt": 1798284392653,
+  "generatedAtISO": "2026-12-26T11:26:32.653Z",
   "source": "https://cs.sjtu.edu.cn/xshd.html",
   "count": 18,
   "seminars": [
+    {
+      "title": "全球午餐会｜2026秋第13期:伪随机关联生成器：安全多方计算的高效预处理",
+      "date": "2026-12-25",
+      "time": "2026.12.25 12:00",
+      "location": "SEIEE 3-414",
+      "speaker": "刘弘庆",
+      "poster": "https://cs.sjtu.edu.cn/upload/image/20261223/20261223134628.png",
+      "link": "https://cs.sjtu.edu.cn/xshd/2150.html"
+    },
+    {
+      "title": "全球午餐会｜2026秋第12期:具身智能安全与自进化",
+      "date": "2026-12-18",
+      "time": "2026.12.18 12:00",
+      "location": "SEIEE 3-414",
+      "speaker": "顾尚定",
+      "poster": "https://cs.sjtu.edu.cn/upload/image/20261215/20261215141027.png",
+      "link": "https://cs.sjtu.edu.cn/xshd/2136.html"
+    },
     {
       "title": "Al Agents as SocialActors",
       "date": "2026-12-18",
@@ -19,7 +37,7 @@
       "time": "2026.12.17 13:00",
       "location": "SEIEE 4-E Valley",
       "speaker": "Venkatesan Guruswami",
-      "poster": "https://cs.sjtu.edu.cn/upload/image/20261211/20261211100156.png",
+      "poster": "https://cs.sjtu.edu.cn/upload/image/20261217/20261217142855.png",
       "link": "https://cs.sjtu.edu.cn/xshd/2126.html"
     },
     {
@@ -138,24 +156,6 @@
       "speaker": "王蒙",
       "poster": "https://cs.sjtu.edu.cn/upload/image/20260921/20260921133451.png",
       "link": "https://cs.sjtu.edu.cn/xshd/1914.html"
-    },
-    {
-      "title": "全球午餐会｜2026秋第1期:全栈AI开源--从算力到智能体的技术共享",
-      "date": "2026-09-18",
-      "time": "2026.09.18 12:00",
-      "location": "SEIEE 3-414",
-      "speaker": "韩泽耀",
-      "poster": "https://cs.sjtu.edu.cn/upload/image/20260915/20260915083641.png",
-      "link": "https://cs.sjtu.edu.cn/xshd/1895.html"
-    },
-    {
-      "title": "Spatiotemporal brain dynamics:organizational principles andcomputationalmechanisms",
-      "date": "2026-09-16",
-      "time": "2026.09.16 10:30",
-      "location": "SEIEE 3-414",
-      "speaker": "Prof. Pulin Gong",
-      "poster": "https://cs.sjtu.edu.cn/upload/image/20260916/20260916084609.jpg",
-      "link": "https://cs.sjtu.edu.cn/xshd/1896.html"
     },
     {
       "title": "启智育才，计往开来 | 第29届全国高校计算机系主任/院长论坛",
