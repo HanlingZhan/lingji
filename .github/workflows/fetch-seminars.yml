@@ -28,9 +28,12 @@ jobs:
       - name: 准备 Node 环境
         uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '22'
 
+      # 海外 runner 访问 cs.sjtu.edu.cn 常超时；脚本内已重试并优雅降级保留旧数据。
+      # 这里再加一层兜底，避免偶发网络问题反复发失败邮件；实际更新由本机定时任务完成。
       - name: 抓取讲座
+        continue-on-error: true
         run: node scripts/fetch-seminars.mjs
 
       - name: 提交抓取结果
